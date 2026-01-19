@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    background: green ;
+    
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.gbtn,
+.hbtn {
+   width:155px;
+   height:120px;
+   font-size: 90px;
+   font-weight: 400;
+   color: red;
+   line-height: 126.67px;
+   margin-bottom: 5px;
+   background-color: black;
+    
+}
+
+.btn-guest button,
+.btn-home button {
+  width: 45px;
+  height: 45px;
+  font-size: 20px;
+  margin-right: 5px;
+  background-color: aquamarine;
+  font-weight: bold;
+}
+
+h3{
+    font-family: Verdana;
+    font-weight: 700;
+    font-size: 40px;
+    text-align: center;
+    color: white;
+}
+
+.btn-rst{
+    margin-top: 20px;
+    color: white;
+    background-color: red;
+    padding: 15px 20px;
+    font-weight: bold;
+}
+
+
+.rst{
+    justify-content: center;
+    display: flex;
+    margin-top: 20px; 
+}
